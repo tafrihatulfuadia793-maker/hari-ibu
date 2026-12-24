@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Ibu Tercinta ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ffe1eb,#fff5f7,#ffdce7);
+  color: #85445c;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+}
+
+.card {
+  background: rgba(255,255,255,.9);
+  width: 100%;
+  max-width: 500px;
+  padding: 35px 25px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 15px 50px #be5a7d30;
+  border: 1px solid white;
+  z-index: 2;
+}
+
+.decor {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-family: 'Great Vibes',cursive;
+  font-size: 55px;
+  color: #d45e89;
+  margin: 10px 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #a66b80;
+  margin-bottom: 20px;
+}
+
+.photo-frame {
+  width: 195px;
+  height: 195px;
+  border-radius: 50%;
+  padding: 7px;
+  margin: 20px auto;
+  background: linear-gradient(135deg,#e78cac,#ffd5e2);
+  box-shadow: 0 5px 25px #e6a2ba;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+.intro {
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+button {
+  border: none;
+  background: linear-gradient(135deg,#e77da0,#cc527c);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px 4px;
+  box-shadow: 0 5px 15px #e9a3ba;
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+#letter {
+  display: none;
+  text-align: left;
+  margin-top: 25px;
+  padding: 22px;
+  background: #fff0f5;
+  border-radius: 20px;
+  line-height: 2;
+  font-size: 13px;
+  animation: fadeIn 1.5s;
+}
+
+#letter h2 {
+  font-family: 'Great Vibes',cursive;
+  text-align: center;
+  font-size: 38px;
+  color: #d45e89;
+  margin-bottom: 15px;
+}
+
+#letter p {
+  margin-bottom: 13px;
+}
+
+.signature {
+  font-family: 'Great Vibes',cursive;
+  font-size: 30px;
+  text-align: right;
+  color: #d45e89;
+  margin-top: 20px;
+}
+
+.footer {
+  font-size: 12px;
+  margin-top: 25px;
+  color: #b17a8e;
+}
+
+.music-btn {
+  background: white;
+  color: #c64e79;
+  box-shadow: none;
+  border: 1px solid #f0c3d2;
+}
+
+.heart,.flower {
+  position: fixed;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.heart {
+  bottom: -30px;
+  font-size: 20px;
+  animation: naik linear forwards;
+}
+
+.flower {
+  top: -30px;
+  font-size: 22px;
+  animation: jatuh linear forwards;
+}
+
+@keyframes naik {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes jatuh {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:400px) {
+  h1 {font-size:45px;}
+  .card {padding:28px 17px;}
+  #letter {padding:17px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="card">
+
+  <div class="decor">🌷 💗 🌷</div>
+
+  <div class="subtitle">
+    A SPECIAL LETTER FOR YOU
+  </div>
+
+  <h1>Untuk Ibu Tercinta</h1>
+
+  <p class="intro">
+    Untuk perempuan hebat yang cintanya tidak pernah
+    meminta balasan. Untuk seseorang yang selalu
+    menjadi rumah ternyaman dalam hidupku.
+  </p>
+
+  <div class="photo-frame">
+    <img src="foto-ibu.jpg" alt="Foto Ibu">
+  </div>
+
+  <h2 style="font-family:'Playfair Display';font-size:19px;">
+    Selamat Hari Ibu ❤️
+  </h2>
+
+  <p class="intro">
+    Ada sebuah surat kecil yang ingin aku sampaikan
+    dari lubuk hati terdalam.
+  </p>
+
+  <button onclick="bukaSurat()">
+    💌 Buka Surat Untuk Ibu
+  </button>
+
+  <br>
+
+  <button class="music-btn" onclick="putarMusik()" id="musicButton">
+    🎵 Putar Musik
+  </button>
+
+  <audio id="musik" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+  </audio>
+
+  <div id="letter">
+
+    <h2>Dear, Ibu ❤️</h2>
+
+    <p>
+      Ibu, mungkin aku bukan anak yang selalu pandai
+      mengungkapkan rasa sayang. Terkadang aku terlalu
+      sibuk dengan duniaku sendiri sampai lupa
+      mengatakan betapa berharganya Ibu dalam hidupku.
+    </p>
+
+    <p>
+      Terima kasih karena sudah menjadi orang yang
+      selalu berusaha memberikan yang terbaik untukku.
+      Terima kasih atas setiap doa, perhatian,
+      kesabaran, dan kasih sayang yang tidak pernah
+      berhenti Ibu berikan.
+    </p>
+
+    <p>
+      Aku tahu, tidak semua perjuangan Ibu bisa aku
+      lihat. Tidak semua lelah Ibu ceritakan.
+      Tetapi aku percaya, ada begitu banyak hal
+      yang sudah Ibu korbankan demi kebahagiaanku.
+    </p>
+
+    <p>
+      Maaf jika selama ini aku pernah membuat Ibu
+      kecewa, belum cukup mendengarkan nasihat Ibu,
+      atau belum bisa menjadi anak yang selalu
+      membanggakan.
+    </p>
+
+    <p>
+      Andai aku bisa membalas semua kebaikan Ibu,
+      mungkin seluruh dunia pun belum cukup untuk
+      menggantikan semua yang sudah Ibu berikan.
+    </p>
+
+    <p>
+      Aku tidak meminta Ibu untuk selalu kuat.
+      Aku hanya berharap Ibu juga punya banyak
+      alasan untuk bahagia, tersenyum, dan menikmati
+      hidup dengan tenang.
+    </p>
+
+    <p>
+      Semoga Allah selalu menjaga Ibu, memberikan
+      kesehatan, umur yang penuh keberkahan,
+      kebahagiaan, serta melindungi setiap langkah Ibu.
+    </p>
+
+    <p>
+      Jika suatu hari aku berhasil meraih impianku,
+      salah satu orang pertama yang ingin aku
+      bahagiakan adalah Ibu.
+    </p>
+
+    <p>
+      Terima kasih sudah menjadi Ibu terbaik
+      dalam hidupku. Aku mungkin tidak sempurna,
+      tetapi rasa sayangku kepada Ibu akan selalu ada.
+    </p>
+
+    <h2 style="margin-top:20px;">
+      Aku Sayang Ibu, Selalu. 💗
+    </h2>
+
+    <div class="signature">
+      Dari anakmu tersayang ❤️
+    </div>
+
+  </div>
+
+  <div class="footer">
+    Dibuat dengan penuh cinta untuk Ibu 🌷
+    <br>
+    Selamat Hari Ibu ❤️
+  </div>
+
+</div>
+</div>
+
+<script>
+
+function bukaSurat() {
+  const surat = document.getElementById("letter");
+
+  surat.style.display = "block";
+
+  surat.scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
+
+  for(let i = 0; i < 20; i++) {
+    setTimeout(buatHati, i * 150);
+  }
+}
+
+function putarMusik() {
+  const musik = document.getElementById("musik");
+  const tombol = document.getElementById("musicButton");
+
+  if(musik.paused) {
+    musik.play().then(() => {
+      tombol.innerHTML = "⏸ Jeda Musik";
+    }).catch(() => {
+      alert("Periksa file musik.mp3!");
+    });
+  } else {
+    musik.pause();
+    tombol.innerHTML = "🎵 Putar Musik";
+  }
+}
+
+function buatHati() {
+  const hati = document.createElement("div");
+  hati.className = "heart";
+  hati.innerHTML = ["💗","💕","❤️","💖"][
+    Math.floor(Math.random()*4)
+  ];
+
+  hati.style.left = Math.random()*100 + "vw";
+  hati.style.animationDuration = (4+Math.random()*4)+"s";
+
+  document.body.appendChild(hati);
+
+  setTimeout(() => hati.remove(),8000);
+}
+
+function buatBunga() {
+  const bunga = document.createElement("div");
+  bunga.className = "flower";
+  bunga.innerHTML = ["🌸","🌷","🌺","🌼"][
+    Math.floor(Math.random()*4)
+  ];
+
+  bunga.style.left = Math.random()*100 + "vw";
+  bunga.style.animationDuration = (6+Math.random()*5)+"s";
+
+  document.body.appendChild(bunga);
+
+  setTimeout(() => bunga.remove(),11000);
+}
+
+setInterval(buatHati,1500);
+setInterval(buatBunga,2500);
+
+</script>
+
+</body>
+</html>
